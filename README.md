@@ -1,4 +1,4 @@
-# João Emanuel Zilli dos Santos
+# João Emanuel Zilli
 
 Computer Engineer
 
